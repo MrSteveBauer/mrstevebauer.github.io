@@ -1,8 +1,8 @@
 // Keeps a copy of the game on the device, so it opens without the internet. vite.config.ts fills in
 // the two values below and puts this beside index.html. It looks after only the game's own files.
-const VERSION = 'f6deadd6d556';
+const VERSION = '1e6284337060';
 /** Every file the game needs, from this folder. The page itself is './'. */
-const FILES = ["./","assets/index-BwFao4Uj.js","assets/index-By7Azk6r.css","manifest.webmanifest","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png"];
+const FILES = ["./","assets/index-DNnGOL3U.js","assets/index-C2pGu3mq.css","manifest.webmanifest","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png"];
 
 const PREFIX = 'benny-files-';
 const CACHE = PREFIX + VERSION;
